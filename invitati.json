@@ -1,0 +1,128 @@
+[
+  {
+    "nume": "Nicolae",
+    "prenume": "Natanael & Mihaela",
+    "masa": "Prezidiu",
+    "informatii": "Mirii"
+  },
+  {
+    "nume": "Popescu",
+    "prenume": "Andrei & Elena",
+    "masa": 1,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Pop",
+    "prenume": "Mihai & Ioana",
+    "masa": 1,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Popa",
+    "prenume": "Ana",
+    "masa": 2,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Ionescu",
+    "prenume": "Radu & Cristina",
+    "masa": 2,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Dumitrescu",
+    "prenume": "Maria",
+    "masa": 3,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Stan",
+    "prenume": "Alexandru & Diana",
+    "masa": 3,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Stoica",
+    "prenume": "Ion & Georgiana",
+    "masa": 4,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Gheorghe",
+    "prenume": "Vlad",
+    "masa": 4,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Rusu",
+    "prenume": "Bianca & Paul",
+    "masa": 5,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Munteanu",
+    "prenume": "Sorin & Raluca",
+    "masa": 5,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Matei",
+    "prenume": "Teodora",
+    "masa": 6,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Constantin",
+    "prenume": "Cătălin & Irina",
+    "masa": 6,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Mihai",
+    "prenume": "Gabriel",
+    "masa": 7,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Marin",
+    "prenume": "Larisa & Robert",
+    "masa": 7,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Tudor",
+    "prenume": "Florin & Oana",
+    "masa": 8,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Dobre",
+    "prenume": "Daria",
+    "masa": 8,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Barbu",
+    "prenume": "Victor & Simona",
+    "masa": 9,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Nistor",
+    "prenume": "Adina",
+    "masa": 9,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Florea",
+    "prenume": "Bogdan & Alina",
+    "masa": 10,
+    "informatii": "Invitat"
+  },
+  {
+    "nume": "Ene",
+    "prenume": "Ștefan",
+    "masa": 10,
+    "informatii": "Invitat"
+  }
+]
