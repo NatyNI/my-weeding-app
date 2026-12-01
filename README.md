@@ -4,7 +4,7 @@ A lightweight, mobile-first web app that helps wedding guests find their table. 
 
 ![Search, pick your name, see your table](docs/screenshot.png)
 
-<sub>Screenshots use sample names.</sub>
+<sub>Screenshots and `invitati.json` use sample names.</sub>
 
 ## How it works
 
